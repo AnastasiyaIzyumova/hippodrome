@@ -1,0 +1,35 @@
+2025-08-17 20:12:16 [main] ERROR Main - Horses list is null
+2025-08-17 20:12:16 [main] ERROR Main - Horses cannot be empty.
+2025-08-17 20:12:16 [main] INFO  Main - Создание Hippodrome, лошадей 30
+2025-08-17 20:12:16 [main] INFO  Main - Создание Hippodrome, лошадей 50
+2025-08-17 20:12:16 [main] ERROR Main - Создание Horse, имя  Name1, скорость 1.0
+2025-08-17 20:12:16 [main] ERROR Main - Создание Horse, имя  Name2, скорость 2.0
+2025-08-17 20:12:16 [main] ERROR Main - Создание Horse, имя  Name3, скорость 2.0
+2025-08-17 20:12:16 [main] INFO  Main - Создание Hippodrome, лошадей 3
+2025-08-17 20:12:16 [main] ERROR Main - Distance is negative
+2025-08-17 20:12:16 [main] ERROR Main - Distance is negative
+2025-08-17 20:12:16 [main] ERROR Main - Создание Horse, имя  Name, скорость 5.0
+2025-08-17 20:12:16 [main] ERROR Main - Создание Horse, имя  Name, скорость 16.0
+2025-08-17 20:12:16 [main] ERROR Main - Создание Horse, имя  Name, скорость 16.0
+2025-08-17 20:12:16 [main] ERROR Main - Создание Horse, имя  Name, скорость 16.0
+2025-08-17 20:12:16 [main] ERROR Main - Name is blank 
+2025-08-17 20:12:16 [main] ERROR Main - Name is blank 
+2025-08-17 20:12:16 [main] ERROR Main - Name is blank 
+2025-08-17 20:12:16 [main] ERROR Main - Name is blank 
+2025-08-17 20:12:16 [main] ERROR Main - Name is blank 
+2025-08-17 20:12:16 [main] ERROR Main - Speed is negative
+2025-08-17 20:12:16 [main] ERROR Main - Speed is negative
+2025-08-17 20:12:16 [main] ERROR Main - Distance is negative
+2025-08-17 20:12:16 [main] ERROR Main - Distance is negative
+2025-08-17 20:12:16 [main] ERROR Main - Name is blank 
+2025-08-17 20:12:16 [main] ERROR Main - Name is blank 
+2025-08-17 20:12:16 [main] ERROR Main - Name is blank 
+2025-08-17 20:12:16 [main] ERROR Main - Name is blank 
+2025-08-17 20:12:16 [main] ERROR Main - Name is blank 
+2025-08-17 20:12:16 [main] ERROR Main - Speed is negative
+2025-08-17 20:12:16 [main] ERROR Main - Speed is negative
+2025-08-17 20:12:16 [main] ERROR Main - Создание Horse, имя  Name, скорость 1.0
+2025-08-17 20:12:16 [main] ERROR Main - Name is null
+2025-08-17 20:12:16 [main] ERROR Main - Создание Horse, имя  Name, скорость 1.0
+2025-08-17 20:12:16 [main] ERROR Main - Name is null
+2025-08-17 20:12:16 [main] ERROR Main - Создание Horse, имя  Name, скорость 1.0
